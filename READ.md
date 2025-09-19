@@ -1,0 +1,1 @@
+A fault-tolerant distributed messaging system where clients send messages to each other through a set of distributed servers. The system support real-time message delivery, storage, and retrieval, ensuring high availability, fault tolerance, and consistency across multiple servers.
